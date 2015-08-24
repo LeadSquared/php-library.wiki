@@ -120,3 +120,9 @@ You can update Sales Activity
 
 Id:- The id of Sales activity you want to update.
 
+### Delete Product
+
+`$leadsquared->delete_product($product_id);`
+
+Using this function you can delete an existing product in leadsquared by providing product id
+

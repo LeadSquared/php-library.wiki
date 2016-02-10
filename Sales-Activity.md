@@ -91,9 +91,9 @@ Using this function you can post sales activity to lead
 
 `$json_data = '{
     "ProspectId": "ID of the lead on which this activity is to be posted",
-    "ProductId": "ID of the product which was sold",
+    "ProductSku": "ID of the product which was sold",
     "Revenue": Revenue as number,
-    "SalesOwner": "who sold the deal? ID of the user",
+    "SalesOwnerEmail": "who sold the deal? Email Id of the user",
     "SalesDate": "date of sale in yyyy-MM-dd HH:mm:ss format"
 }';`
 
